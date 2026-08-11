@@ -1,0 +1,4 @@
+@semaphore-protocol/contracts/=lib/semaphore/packages/contracts/contracts/
+forge-std/=lib/forge-std/src/
+openzeppelin-contracts/=lib/openzeppelin-contracts/
+@openzeppelin/=lib/openzeppelin-contracts/

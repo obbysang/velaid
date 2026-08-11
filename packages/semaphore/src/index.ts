@@ -1,0 +1,6 @@
+export { createIdentity, importIdentity, commitmentOf } from "./identity.js"
+export { buildEligibilityGroup, groupRoot, addMember } from "./group.js"
+export { generateClaimProof, verifyClaimProof, claimPublicInputs } from "./proof.js"
+export type { GenerateClaimProofArgs } from "./proof.js"
+export type { SemaphoreProof } from "./proof.js"
+export { campaignScope, recipientSignal } from "./scope.js"

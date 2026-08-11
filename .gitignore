@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Builds
+dist/
+build/
+out/
+coverage/
+cache/
+*.tsbuildinfo
+.next/
+turbo/
+
+# Foundry
+contracts/cache/
+contracts/out/
+contracts/broadcast/
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Prisma
+apps/api/node_modules/.prisma
+apps/api/generated/
