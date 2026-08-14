@@ -1,3 +1,7 @@
+import type { IPaymentAdapter } from "./adapter.js"
+import { DirectTransferAdapter } from "./adapters/direct-transfer.js"
+import { KohakuPrivacyPoolAdapter } from "./adapters/kohaku-privacy-pool.js"
+
 export type { IPaymentAdapter, WithdrawalRequest, WithdrawalResult } from "./adapter.js"
 export { DirectTransferAdapter } from "./adapters/direct-transfer.js"
 export { KohakuPrivacyPoolAdapter } from "./adapters/kohaku-privacy-pool.js"

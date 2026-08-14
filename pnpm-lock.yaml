@@ -15,7 +15,32 @@ importers:
         specifier: ^5.6.3
         version: 5.9.3
 
+  apps/api:
+    dependencies:
+      '@veilaid/contracts':
+        specifier: workspace:*
+        version: link:../../packages/contracts
+      '@veilaid/sdk':
+        specifier: workspace:*
+        version: link:../../packages/sdk
+      ethers:
+        specifier: ^6.13.4
+        version: 6.17.0
+    devDependencies:
+      '@types/node':
+        specifier: ^22.10.0
+        version: 22.20.1
+      typescript:
+        specifier: ^5.6.3
+        version: 5.9.3
+
+  apps/web: {}
+
   packages/contracts:
+    dependencies:
+      ethers:
+        specifier: ^6.13.4
+        version: 6.17.0
     devDependencies:
       typescript:
         specifier: ^5.6.3
@@ -43,6 +68,12 @@ importers:
 
   packages/sdk:
     dependencies:
+      '@semaphore-protocol/group':
+        specifier: 4.14.3
+        version: 4.14.3
+      '@semaphore-protocol/identity':
+        specifier: 4.14.3
+        version: 4.14.3
       '@veilaid/contracts':
         specifier: workspace:*
         version: link:../contracts

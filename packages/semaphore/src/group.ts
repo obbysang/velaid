@@ -1,4 +1,5 @@
 import { Group } from "@semaphore-protocol/group"
+import { bigNumberishToBigInt } from "@zk-kit/utils"
 import type { BigNumberish } from "@zk-kit/utils"
 
 /**
@@ -10,7 +11,7 @@ import type { BigNumberish } from "@zk-kit/utils"
  * `merkleTreeDepth` configured on the campaign.
  */
 export function buildEligibilityGroup(members: BigNumberish[]): Group {
-  return new Group(members.map((m) => BigInt(m)))
+  return new Group(members.map((m) => bigNumberishToBigInt(m)))
 }
 
 export function groupRoot(group: Group): bigint {
@@ -22,5 +23,5 @@ export function groupDepth(group: Group): number {
 }
 
 export function addMember(group: Group, commitment: BigNumberish): void {
-  group.addMember(commitment)
+  group.addMember(bigNumberishToBigInt(commitment))
 }

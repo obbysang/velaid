@@ -1,9 +1,16 @@
 import type { Identity } from "@semaphore-protocol/identity"
 import type { Group } from "@semaphore-protocol/group"
 import { generateProof, verifyProof } from "@semaphore-protocol/proof"
-import type { SnarkArtifacts } from "@zk-kit/artifacts"
 import type { BigNumberish } from "ethers"
 import { campaignScope, recipientSignal } from "./scope.js"
+
+/**
+ * Paths to the Semaphore Groth16 proving artifacts. `@zk-kit/artifacts`
+ * defines the same shape (`{ wasm, zkey }`), but its published type
+ * declarations do not resolve under NodeNext module resolution, so the
+ * shape is declared here and is assignable to what the proof package accepts.
+ */
+export type SnarkArtifacts = { wasm: string; zkey: string }
 
 export type SemaphoreProof = {
   merkleTreeDepth: number

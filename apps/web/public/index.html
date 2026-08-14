@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VeilAid — Private, Verifiable Financial Aid</title>
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body>
+    <header>
+      <img src="/assets/veilaid.svg" alt="VeilAid" class="logo" />
+      <h1>VeilAid</h1>
+      <p class="tagline">Private, verifiable financial aid — without exposing who received it.</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <div class="card-head">
+          <h2>Public Explorer</h2>
+          <button id="refresh">Refresh</button>
+        </div>
+        <div id="status" class="status">loading…</div>
+        <table id="campaigns" class="hidden">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Name</th>
+              <th>Status</th>
+              <th>Funded</th>
+              <th>Distributed</th>
+              <th>Claims</th>
+              <th>Remaining</th>
+              <th>Per claim</th>
+              <th>Window</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        <div class="privacy-note">
+          Recipients stay private: only aggregate numbers and fresh, unlinkable recipient wallets ever appear on-chain.
+        </div>
+      </section>
+    </main>
+
+    <script src="/assets/app.js" type="module"></script>
+  </body>
+</html>
